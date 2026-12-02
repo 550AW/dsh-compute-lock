@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Compute load lock",
+    "description": "Draws an “agent under heavy compute” screen across the whole window: live CPU/GPU/VRAM/token readings, a streaming execution log, a progress bar with an ETA, and a local-input-locked badge. The lock is real: the screen takes pointer events and swallows active keyboard input, so the composer underneath receives no characters. Toggle it from the sidebar footer action; the detailed page explains how to release it. Limits: it locks this DSH window only, other applications keep working, a page reload releases it, and the lock is not persisted across reloads.",
+    "detail": "docs/DETAIL.md"
+  }
+}

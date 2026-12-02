@@ -1,0 +1,46 @@
+{
+  "name": "compute-lock",
+  "version": "1.0.1",
+  "description": "Fullscreen compute-lock screen for DeepSeek Harness: it shows the agent hard at work and really blocks mouse and keyboard input until you release it yourself.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/550AW/dsh-compute-lock.git"
+  },
+  "homepage": "https://github.com/550AW/dsh-compute-lock#readme",
+  "bugs": {
+    "url": "https://github.com/550AW/dsh-compute-lock/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "bundle"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "private": true
+}

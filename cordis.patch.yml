@@ -1,0 +1,4 @@
+- insert:
+    - id: compute-lock
+      name: 'compute-lock'
+      config: {}
